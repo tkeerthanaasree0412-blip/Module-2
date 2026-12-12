@@ -25,11 +25,9 @@ result(num1, num2)
 
 ## Output
 
-```text
-Enter first integer: 17
-Enter second integer: 5
-Modulo: 2
-```
+<img width="389" height="202" alt="image" src="https://github.com/user-attachments/assets/afbce471-5515-4b4e-a1b6-13861ca1b733" />```text
+
+
 
 ## Result
 The program defines the `result` function and computes the remainder using the modulo operator `%`.
