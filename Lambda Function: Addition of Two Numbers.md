@@ -19,11 +19,7 @@ print("Sum:", f(num1, num2))
 
 ## Output
 
-```text
-Enter first integer: 12
-Enter second integer: 8
-Sum: 20
-```
+<img width="349" height="196" alt="image" src="https://github.com/user-attachments/assets/e94d636f-7a1c-4059-8d78-6f9fbbb45a72" />
 
 ## Result
 The program uses a lambda function to add two user-entered integers and prints the sum.
