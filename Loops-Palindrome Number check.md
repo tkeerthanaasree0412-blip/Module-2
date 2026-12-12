@@ -33,10 +33,8 @@ else:
 
 ## Output
 
-```text
-Enter a number: 121
-121 is a palindrome.
-```
+<img width="315" height="187" alt="image" src="https://github.com/user-attachments/assets/0c349216-354d-435b-b13f-d366fdbe998a" />
+
 
 ## Result
 The program reverses the digits of the entered number using a `while` loop and checks whether it is a palindrome.
