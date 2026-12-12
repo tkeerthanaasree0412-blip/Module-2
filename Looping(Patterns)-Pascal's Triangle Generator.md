@@ -42,14 +42,7 @@ for n in range(rows):
 
 ## Sample Output
 
-```text
-Enter the number of rows: 5
-    1 
-   1 1 
-  1 2 1 
- 1 3 3 1 
-1 4 6 4 1 
-```
+<img width="337" height="285" alt="image" src="https://github.com/user-attachments/assets/d20180e2-d2e1-4aec-9034-4e1970bdd5bc" />
 
 ## Result
 The program generates and prints Pascal's Triangle for the user-specified number of rows.
