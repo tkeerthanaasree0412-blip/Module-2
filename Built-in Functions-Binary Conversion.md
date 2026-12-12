@@ -16,9 +16,6 @@ print("Binary representation of", a, "is:", bin(a))
 
 ## Output
 
-```text
-Binary representation of 16 is: 0b10000
-```
-
+<img width="440" height="110" alt="image" src="https://github.com/user-attachments/assets/ee3b4b9c-3fd8-4b86-9d0e-521f198e97d9" />
 ## Result
 The program converts `16` to its binary representation `0b10000` using `bin()`.
