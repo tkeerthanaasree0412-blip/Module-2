@@ -19,9 +19,8 @@ print("Binary representation of", a, "is:", bin(a))
 
 ## Output
 
-```text
-Binary representation of 16 is: 0b10000
-```
+<img width="440" height="110" alt="image" src="https://github.com/user-attachments/assets/ee3b4b9c-3fd8-4b86-9d0e-521f198e97d9" />
+
 
 ## Result
 The program converts `16` to its binary representation `0b10000` using `bin()`.
@@ -53,11 +52,8 @@ result(num1, num2)
 
 ## Output
 
-```text
-Enter first integer: 17
-Enter second integer: 5
-Modulo: 2
-```
+<img width="389" height="202" alt="image" src="https://github.com/user-attachments/assets/afbce471-5515-4b4e-a1b6-13861ca1b733" />
+
 
 ## Result
 The program defines the `result` function and computes the remainder using the modulo operator `%`.
@@ -83,11 +79,8 @@ print("Sum:", f(num1, num2))
 
 ## Output
 
-```text
-Enter first integer: 12
-Enter second integer: 8
-Sum: 20
-```
+<img width="349" height="196" alt="image" src="https://github.com/user-attachments/assets/e94d636f-7a1c-4059-8d78-6f9fbbb45a72" />
+
 
 ## Result
 The program uses a lambda function to add two user-entered integers and prints the sum.
@@ -137,14 +130,8 @@ for n in range(rows):
 
 ## Sample Output
 
-```text
-Enter the number of rows: 5
-    1 
-   1 1 
-  1 2 1 
- 1 3 3 1 
-1 4 6 4 1 
-```
+<img width="337" height="285" alt="image" src="https://github.com/user-attachments/assets/d20180e2-d2e1-4aec-9034-4e1970bdd5bc" />
+
 
 ## Result
 The program generates and prints Pascal's Triangle for the user-specified number of rows.
@@ -185,10 +172,8 @@ else:
 
 ## Output
 
-```text
-Enter a number: 121
-121 is a palindrome.
-```
+<img width="315" height="187" alt="image" src="https://github.com/user-attachments/assets/01912ad5-d256-4324-afad-4800ae543522" />
+
 
 ## Result
 The program reverses the digits of the entered number using a `while` loop and checks whether it is a palindrome.
